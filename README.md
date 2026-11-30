@@ -1,5 +1,7 @@
 # Online Retail: Data Cleaning, EDA & RFM Segmentation
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 **Business question:** a UK online gift wholesaler wants to know where its revenue
 really comes from, which customers to protect or win back, and when to plan for peak
 demand. The raw transaction log is messy, so answering correctly starts with
